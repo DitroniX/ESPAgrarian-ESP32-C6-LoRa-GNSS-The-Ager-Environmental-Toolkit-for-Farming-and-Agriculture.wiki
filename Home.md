@@ -1,11 +1,9 @@
-[Read the project updates](Updates).
-
 Welcome to the **ESPAgrarian** (ESP32-C6 LoRa GNSS, The Ager Environmental Toolkit for Farming and Agriculture)- wiki!
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Code docs](https://docs.ditronix.net/code/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture/) · [Discussions](https://github.com/DitroniX/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture/discussions)
+[Code docs](https://docs.ditronix.net/code/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture/) · [Board updates](https://docs.ditronix.net/projects/espagrarian/Updates) · [Discussions](https://github.com/DitroniX/ESPAgrarian-ESP32-C6-LoRa-GNSS-The-Ager-Environmental-Toolkit-for-Farming-and-Agriculture/discussions)
 <!-- /ditronix-guide-links -->
 
 .. Watch This Space!  (*Placeholder*)
